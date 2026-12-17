@@ -2,7 +2,7 @@
 from pathlib import Path
 import subprocess
 
-parts='result geometry section regularity finite support inner outer audit'.split()
+parts='result geometry section regularity finite support inner outer audit stability probe'.split()
 doc=[]
 for key in parts:
     p=Path(key+'.md').read_text()

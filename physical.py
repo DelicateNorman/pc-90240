@@ -44,3 +44,17 @@ for i,j in [(2,0),(6,2),(12,6),(28,22),(27,15)]:
     pred=np.exp(-h/2)*z**(i-j)*np.sqrt(factorial(j)/factorial(i))*eval_genlaguerre(j,i-j,h)
     assert abs(val-pred)<2e-12
 print('position integrals: shear and Weyl expectations, sign control, 5 Hermite entries OK')
+
+# Compare dilation derivative with the number-energy identity on a complex test.
+p=np.array([0,6,12])
+c=np.array([1,.3j,-.1])
+c/=np.linalg.norm(c)
+def deriv(q):
+    def v(t):
+        return np.exp(-t/2)*sum(z*ho(int(n),np.exp(-t)*q) for z,n in zip(c,p))
+    h=1.e-5
+    return abs((v(h)-v(-h))/(2*h))**2
+d,_=quad_vec(deriv,-16,16,epsabs=1e-11,epsrel=1e-11)
+v=(sum(abs(c)**2*(2*p+1)**2)+3)/8
+assert abs(v-d)<1e-7
+print('dilation generator by finite differences and number formula',d,v)

@@ -1,0 +1,25 @@
+stable.py: full shape penalty
+8 gap divided by radius squared [0.01231956189 +/- 1.77e-12] radius [0.518886640 +/- 8.41e-11]
+through 530 [5.367046 +/- 2.84e-7] [0.008476301 +/- 4.24e-10] [0.00088719843 +/- 2.70e-12]
+through 560 [5.114301 +/- 3.28e-7] [0.008712641 +/- 3.49e-10] [0.0025610673 +/- 3.58e-11]
+through 620 [4.655249 +/- 4.00e-7] [0.009269697 +/- 4.23e-11] [0.0062450704 +/- 1.36e-11]
+through 720 [3.999410 +/- 1.74e-8] [0.01055506 +/- 3.28e-9] [0.013266923 +/- 3.11e-12]
+through 850 [3.150330 +/- 1.48e-7] [0.01367771 +/- 3.34e-9] [0.026678416 +/- 3.76e-10]
+through 950 [2.130712 +/- 1.09e-7] [0.02127161 +/- 2.70e-9] [0.053197042 +/- 3.37e-10]
+cusp [0.11169083 +/- 1.94e-10]
+
+recheck.py: independent tangent test
+direct vacuum Schur 406 vertices, 364 cells [4.57357704153e-6 +/- 4.42e-19]
+
+budgets.py: rational envelopes, spectrum and distance constants
+local budgets OK, squared potential norm below 17968 / 100000
+rational band 216 85 margin millionths > 609
+rational band 205 88 margin millionths > 2295
+rational band 187 94 margin millionths > 5680
+rational band 161 107 margin millionths > 12231
+rational band 127 138 margin millionths > 24847
+rational band 86 214 margin millionths > 49809
+
+physical.py: dilation and convention diagnostics
+position integrals: shear and Weyl expectations, sign control, 5 Hermite entries OK
+dilation generator by finite differences and number formula 2.927272722090829 2.927272727272727
